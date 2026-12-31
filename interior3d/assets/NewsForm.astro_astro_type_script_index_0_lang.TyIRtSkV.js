@@ -1,0 +1,1 @@
+import{c as o,n}from"./form.ucprPhI_.js";for(const e of document.querySelectorAll("[data-news]")){const t=e.querySelector("[name=contact]"),a={field:t,message:e.dataset.invalid};o(e,{check:()=>n(t.value)?null:a,body:()=>({contact:t.value,news:!0}),explain:c=>c==="contact"?a:{field:t,message:e.dataset.failed},accept:()=>!0})}
